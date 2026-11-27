@@ -1714,6 +1714,236 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:SM712_SOT23"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SM712_SOT23"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
+				(at -3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transient voltage suppressor thyrector transil"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SM712_SOT23_0_0"
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SM712_SOT23_0_1"
+				(polyline
+					(pts
+						(xy -6.35 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.35 -1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -6.35 1.27) (xy -6.35 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.27) (xy -3.81 1.27) (xy -3.81 -1.27) (xy -4.318 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy 6.35 -1.27) (xy 6.35 1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.318 1.27) (xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.302 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SM712_SOT23_1_1"
+				(pin passive line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "common"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Graphic:Logo_Open_Hardware_Small"
 			(exclude_from_sim no)
 			(in_bom no)
@@ -3698,6 +3928,321 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Transistor_FET:BSS138"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BSS138"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BSS138_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BSS138_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -4214,7 +4759,7 @@
 		(uuid "00581c2f-9fc6-41d9-ad0c-bf63324c8592")
 	)
 	(junction
-		(at 165.1 127)
+		(at 139.7 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0b6843f4-8ae6-4536-9c52-9613bb55f763")
@@ -4226,22 +4771,40 @@
 		(uuid "161cfb67-fe42-460a-9a93-e443b299ddee")
 	)
 	(junction
-		(at 128.27 140.97)
+		(at 40.64 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16dea5d3-9cfd-42b5-9ab0-c2b45b907aa0")
 	)
 	(junction
-		(at 135.89 146.05)
+		(at 162.56 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fe0ae49-b272-4e92-bca1-91aefd41c2a5")
+	)
+	(junction
+		(at 48.26 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "32fd97c2-7532-4333-a1bc-5f31d3eb0784")
 	)
 	(junction
-		(at 210.82 127)
+		(at 185.42 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3568411d-ab32-4560-9f23-bb51193754aa")
+	)
+	(junction
+		(at 68.58 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3648e22d-fb89-4117-916f-781a584b961d")
+	)
+	(junction
+		(at 264.16 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b9f4ca7-0491-4049-ae55-ca4f4e5703c1")
 	)
 	(junction
 		(at 254 38.1)
@@ -4250,19 +4813,25 @@
 		(uuid "3bd43588-1de2-4244-9c1b-8e39f97c6ba6")
 	)
 	(junction
-		(at 91.44 113.03)
+		(at 248.92 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d48a65c-9359-4a54-913c-21064d25f7fd")
+	)
+	(junction
+		(at 68.58 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48c5cf82-a044-4201-a9b3-b30de798b4e5")
 	)
 	(junction
-		(at 133.35 146.05)
+		(at 45.72 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e07f29b-274d-4a5f-b887-1bbbc55b50c3")
 	)
 	(junction
-		(at 261.62 127)
+		(at 236.22 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6875ead8-7f07-44c5-ae27-b69ddebb49aa")
@@ -4274,13 +4843,19 @@
 		(uuid "69ffd91e-9a1d-4368-af5a-8bbf35451d97")
 	)
 	(junction
-		(at 130.81 143.51)
+		(at 43.18 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6cd18d15-a3b6-4f78-8ade-045fc8e74853")
 	)
 	(junction
-		(at 114.3 102.87)
+		(at 114.3 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7fe8f82f-b049-43d4-b689-36de82abef72")
+	)
+	(junction
+		(at 91.44 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "801b2f6d-4310-40be-9adc-646a91918438")
@@ -4298,10 +4873,22 @@
 		(uuid "8a971275-22aa-4283-9178-6282b7aa418b")
 	)
 	(junction
-		(at 123.19 48.26)
+		(at 129.54 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9aabc080-b038-4c0e-89b0-e8c13b3d9460")
+	)
+	(junction
+		(at 129.54 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f018e12-a715-4b71-aac8-35bfc7c1a561")
+	)
+	(junction
+		(at 114.3 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ff90fc0-6d88-4874-9ff7-495163135a6e")
 	)
 	(junction
 		(at 243.84 38.1)
@@ -4310,16 +4897,34 @@
 		(uuid "a538a28a-98e1-4d48-b419-2d5f3c72c34b")
 	)
 	(junction
-		(at 236.22 127)
+		(at 264.16 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a758a265-ac1d-4f6b-bc22-47cff1358de8")
+	)
+	(junction
+		(at 210.82 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a97c2c65-a151-4b72-b5a8-e4375b8dfce9")
+	)
+	(junction
+		(at 162.56 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae4a7581-8c4b-488a-b98c-3e77012d1e02")
 	)
 	(junction
 		(at 78.74 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b677e041-1061-4fbc-9701-694996ed21b1")
+	)
+	(junction
+		(at 129.54 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c19ce3fa-2a8e-4ea1-86a5-bb34fa54eeae")
 	)
 	(junction
 		(at 78.74 52.07)
@@ -4334,13 +4939,13 @@
 		(uuid "cc4091e5-fde6-42b8-8820-46ea102df2d7")
 	)
 	(junction
-		(at 125.73 138.43)
+		(at 38.1 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df31e1b0-9074-46cb-ab95-2efdb47d85b6")
 	)
 	(junction
-		(at 185.42 127)
+		(at 160.02 127)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f662127d-c07d-4b0d-b2f6-7d81894145f9")
@@ -4371,7 +4976,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 113.03) (xy 114.3 115.57)
+			(xy 91.44 149.86) (xy 91.44 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4381,7 +4986,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 125.73) (xy 91.44 128.27)
+			(xy 68.58 162.56) (xy 68.58 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4391,7 +4996,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 127) (xy 218.44 127)
+			(xy 185.42 127) (xy 193.04 127)
 		)
 		(stroke
 			(width 0)
@@ -4401,7 +5006,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 102.87) (xy 114.3 102.87)
+			(xy 88.9 139.7) (xy 91.44 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4421,7 +5026,17 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 127) (xy 261.62 129.54)
+			(xy 127 127) (xy 129.54 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07dbbcec-e685-4a5d-bd89-d62d01becb33")
+	)
+	(wire
+		(pts
+			(xy 236.22 127) (xy 236.22 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4431,7 +5046,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 102.87) (xy 114.3 105.41)
+			(xy 91.44 139.7) (xy 91.44 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4461,7 +5076,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 127) (xy 185.42 129.54)
+			(xy 160.02 127) (xy 160.02 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4501,7 +5116,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 43.18) (xy 148.59 43.18)
+			(xy 152.4 43.18) (xy 154.94 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4531,7 +5146,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 134.62) (xy 251.46 137.16)
+			(xy 226.06 134.62) (xy 226.06 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4541,13 +5156,23 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 143.51) (xy 135.89 143.51)
+			(xy 43.18 144.78) (xy 48.26 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1ac1af5a-adae-4214-963e-939b452e6876")
+	)
+	(wire
+		(pts
+			(xy 63.5 149.86) (xy 68.58 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd134d3-ea62-4ede-9641-9ec0f5acd1cb")
 	)
 	(wire
 		(pts
@@ -4581,7 +5206,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 50.8) (xy 123.19 50.8)
+			(xy 132.08 50.8) (xy 129.54 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4611,7 +5236,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 146.05) (xy 133.35 146.05)
+			(xy 35.56 147.32) (xy 45.72 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4671,7 +5296,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 138.43) (xy 125.73 138.43)
+			(xy 35.56 139.7) (xy 38.1 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4711,7 +5336,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 116.84) (xy 200.66 119.38)
+			(xy 175.26 116.84) (xy 175.26 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4731,7 +5356,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 140.97) (xy 135.89 140.97)
+			(xy 40.64 142.24) (xy 48.26 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4741,7 +5366,17 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 143.51) (xy 130.81 143.51)
+			(xy 114.3 114.3) (xy 121.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30df3ff2-71a3-40b1-8d79-5535f9457625")
+	)
+	(wire
+		(pts
+			(xy 35.56 144.78) (xy 43.18 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4801,6 +5436,16 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 114.3) (xy 256.54 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dd37432-cd47-46ef-8865-5a9bb253ff9e")
+	)
+	(wire
+		(pts
 			(xy 114.3 50.8) (xy 120.65 50.8)
 		)
 		(stroke
@@ -4831,7 +5476,17 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 146.05) (xy 135.89 146.05)
+			(xy 154.94 43.18) (xy 154.94 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "456e333c-d327-45ee-b172-3bfd106d979b")
+	)
+	(wire
+		(pts
+			(xy 45.72 147.32) (xy 48.26 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4851,6 +5506,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 34.29) (xy 162.56 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49633550-2899-43e8-8952-979a62fe8700")
+	)
+	(wire
+		(pts
 			(xy 190.5 55.88) (xy 190.5 58.42)
 		)
 		(stroke
@@ -4861,7 +5526,17 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 138.43) (xy 146.05 138.43)
+			(xy 162.56 57.15) (xy 162.56 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b33cab7-ca59-4635-8330-1272d46c7441")
+	)
+	(wire
+		(pts
+			(xy 55.88 139.7) (xy 58.42 139.7)
 		)
 		(stroke
 			(width 0)
@@ -4871,7 +5546,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 48.26) (xy 123.19 48.26)
+			(xy 114.3 48.26) (xy 132.08 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4881,7 +5556,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 161.29) (xy 130.81 143.51)
+			(xy 43.18 162.56) (xy 43.18 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4891,7 +5566,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 163.83) (xy 133.35 146.05)
+			(xy 45.72 165.1) (xy 45.72 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4921,7 +5596,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 116.84) (xy 175.26 119.38)
+			(xy 149.86 116.84) (xy 149.86 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4931,7 +5606,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 140.97) (xy 128.27 140.97)
+			(xy 35.56 142.24) (xy 40.64 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4941,7 +5616,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 134.62) (xy 175.26 137.16)
+			(xy 149.86 134.62) (xy 149.86 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4951,7 +5626,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 127) (xy 210.82 127)
+			(xy 182.88 127) (xy 185.42 127)
 		)
 		(stroke
 			(width 0)
@@ -4961,7 +5636,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 33.02) (xy 135.89 35.56)
+			(xy 142.24 33.02) (xy 142.24 35.56)
 		)
 		(stroke
 			(width 0)
@@ -4981,7 +5656,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 138.43) (xy 146.05 135.89)
+			(xy 114.3 116.84) (xy 114.3 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "570aac89-50fb-4374-a022-272ef5cb2f71")
+	)
+	(wire
+		(pts
+			(xy 58.42 139.7) (xy 58.42 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5021,7 +5706,17 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 102.87) (xy 99.06 100.33)
+			(xy 248.92 124.46) (xy 248.92 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6491a14d-88b0-4e00-9654-a010fd62fd87")
+	)
+	(wire
+		(pts
+			(xy 76.2 139.7) (xy 76.2 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5031,7 +5726,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 102.87) (xy 116.84 102.87)
+			(xy 91.44 139.7) (xy 93.98 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5051,7 +5746,17 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 161.29) (xy 130.81 161.29)
+			(xy 111.76 127) (xy 114.3 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c3176a-9018-41c3-a78b-d817f935cad7")
+	)
+	(wire
+		(pts
+			(xy 35.56 162.56) (xy 43.18 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5061,13 +5766,33 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 134.62) (xy 200.66 137.16)
+			(xy 175.26 134.62) (xy 175.26 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "71c69eed-573c-4be8-a818-2ff364646ada")
+	)
+	(wire
+		(pts
+			(xy 264.16 124.46) (xy 264.16 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72661181-0b19-4292-84a5-eb51160730e1")
+	)
+	(wire
+		(pts
+			(xy 248.92 114.3) (xy 248.92 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78727a4b-2048-41ff-8a9a-f8d2a858a9d1")
 	)
 	(wire
 		(pts
@@ -5101,7 +5826,27 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 127) (xy 243.84 127)
+			(xy 264.16 111.76) (xy 264.16 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b9ab5c6-ba8a-4f6b-92bc-3e705393cc85")
+	)
+	(wire
+		(pts
+			(xy 63.5 153.67) (xy 63.5 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf7e797-613d-47fd-bb42-006821cee823")
+	)
+	(wire
+		(pts
+			(xy 210.82 127) (xy 218.44 127)
 		)
 		(stroke
 			(width 0)
@@ -5111,7 +5856,17 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 66.04) (xy 135.89 68.58)
+			(xy 162.56 34.29) (xy 162.56 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e5bb073-b42c-4ef4-b061-1e7d6228fa36")
+	)
+	(wire
+		(pts
+			(xy 142.24 66.04) (xy 142.24 68.58)
 		)
 		(stroke
 			(width 0)
@@ -5131,6 +5886,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 114.3) (xy 129.54 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84b192b1-45c8-4e64-bc08-afbaf6aa6b6e")
+	)
+	(wire
+		(pts
 			(xy 71.12 52.07) (xy 78.74 52.07)
 		)
 		(stroke
@@ -5141,7 +5906,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 113.03) (xy 91.44 115.57)
+			(xy 68.58 149.86) (xy 68.58 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5151,7 +5916,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 127) (xy 167.64 127)
+			(xy 139.7 127) (xy 142.24 127)
 		)
 		(stroke
 			(width 0)
@@ -5161,13 +5926,43 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 163.83) (xy 133.35 163.83)
+			(xy 264.16 127) (xy 261.62 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88d5c675-b457-46b2-9b56-3b40ee989f50")
+	)
+	(wire
+		(pts
+			(xy 154.94 34.29) (xy 162.56 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b3ca9fa-1868-4321-9714-04700887370b")
+	)
+	(wire
+		(pts
+			(xy 35.56 165.1) (xy 45.72 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8ba82437-289c-4c3a-864a-96d4e605336b")
+	)
+	(wire
+		(pts
+			(xy 264.16 114.3) (xy 256.54 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d9be68a-807c-47fc-9a97-8e16dac8949a")
 	)
 	(wire
 		(pts
@@ -5181,13 +5976,23 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 45.72) (xy 125.73 45.72)
+			(xy 118.11 45.72) (xy 132.08 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "91e69b59-098c-42e3-b555-10bcc8576771")
+	)
+	(wire
+		(pts
+			(xy 63.5 165.1) (xy 68.58 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92018499-d4dc-4ebb-ba62-4f36ba28a61f")
 	)
 	(wire
 		(pts
@@ -5201,7 +6006,27 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 158.75) (xy 128.27 140.97)
+			(xy 114.3 124.46) (xy 114.3 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "943aff76-61e7-4e24-84ee-ef3a0e118eb8")
+	)
+	(wire
+		(pts
+			(xy 121.92 114.3) (xy 121.92 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99c56b72-74bb-4fda-8402-d1c7c87ca848")
+	)
+	(wire
+		(pts
+			(xy 40.64 160.02) (xy 40.64 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5221,7 +6046,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 116.84) (xy 226.06 119.38)
+			(xy 200.66 116.84) (xy 200.66 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5231,7 +6056,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 127) (xy 269.24 127)
+			(xy 236.22 127) (xy 248.92 127)
 		)
 		(stroke
 			(width 0)
@@ -5251,7 +6076,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 110.49) (xy 91.44 113.03)
+			(xy 68.58 147.32) (xy 68.58 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5261,7 +6086,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 156.21) (xy 125.73 138.43)
+			(xy 38.1 157.48) (xy 38.1 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5281,7 +6106,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 116.84) (xy 251.46 119.38)
+			(xy 226.06 116.84) (xy 226.06 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5291,7 +6116,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 134.62) (xy 226.06 137.16)
+			(xy 200.66 134.62) (xy 200.66 137.16)
 		)
 		(stroke
 			(width 0)
@@ -5311,13 +6136,33 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 138.43) (xy 135.89 138.43)
+			(xy 38.1 139.7) (xy 48.26 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a96a98b6-143d-402f-9b3e-c95cfb087c36")
+	)
+	(wire
+		(pts
+			(xy 63.5 161.29) (xy 63.5 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9af01d1-89e0-42a5-9bbf-757dda6eb51a")
+	)
+	(wire
+		(pts
+			(xy 251.46 127) (xy 248.92 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa52fd5d-6d1f-4c18-8dcb-0d26f834bf2d")
 	)
 	(wire
 		(pts
@@ -5331,13 +6176,23 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 124.46) (xy 165.1 127)
+			(xy 139.7 124.46) (xy 139.7 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ae8d256b-4d4d-4a19-b76e-b31cc2705e76")
+	)
+	(wire
+		(pts
+			(xy 114.3 111.76) (xy 114.3 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b86817-672e-4043-8532-5e5ec51a3d29")
 	)
 	(wire
 		(pts
@@ -5371,7 +6226,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 127) (xy 261.62 127)
+			(xy 233.68 127) (xy 236.22 127)
 		)
 		(stroke
 			(width 0)
@@ -5381,7 +6236,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 146.05) (xy 135.89 148.59)
+			(xy 48.26 147.32) (xy 48.26 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5391,13 +6246,23 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 48.26) (xy 123.19 50.8)
+			(xy 129.54 48.26) (xy 129.54 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ba9db705-d4f7-4a78-9210-faf5843131e1")
+	)
+	(wire
+		(pts
+			(xy 129.54 66.04) (xy 129.54 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc4ec4e1-8dcf-48e6-9d0d-47d704d83a73")
 	)
 	(wire
 		(pts
@@ -5411,7 +6276,17 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 127) (xy 236.22 129.54)
+			(xy 129.54 50.8) (xy 129.54 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdbe5950-b40a-4d4f-9891-6a11525fdaed")
+	)
+	(wire
+		(pts
+			(xy 210.82 127) (xy 210.82 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5421,13 +6296,43 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 127) (xy 165.1 127)
+			(xy 129.54 127) (xy 139.7 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c49e5115-0ca3-41ad-bcac-d74b132b1ab6")
+		(uuid "bf52e7e5-94b2-434d-a717-0dc789bfd291")
+	)
+	(wire
+		(pts
+			(xy 165.1 57.15) (xy 162.56 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2db3c54-97aa-4e2e-b026-9fa4a3214ea8")
+	)
+	(wire
+		(pts
+			(xy 154.94 48.26) (xy 154.94 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49e18c4-8adf-41d2-ac93-c95b3e55c096")
+	)
+	(wire
+		(pts
+			(xy 154.94 57.15) (xy 162.56 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c59192a2-d043-4ee2-a258-86f37c53f873")
 	)
 	(wire
 		(pts
@@ -5451,7 +6356,17 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 127) (xy 210.82 129.54)
+			(xy 264.16 116.84) (xy 264.16 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c72360b8-c86e-4dc4-b558-bb3b51c0b3f6")
+	)
+	(wire
+		(pts
+			(xy 185.42 127) (xy 185.42 129.54)
 		)
 		(stroke
 			(width 0)
@@ -5461,7 +6376,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 156.21) (xy 125.73 156.21)
+			(xy 35.56 157.48) (xy 38.1 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5491,7 +6406,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 127) (xy 236.22 127)
+			(xy 208.28 127) (xy 210.82 127)
 		)
 		(stroke
 			(width 0)
@@ -5501,7 +6416,17 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 158.75) (xy 128.27 158.75)
+			(xy 266.7 127) (xy 264.16 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce487b07-9449-44d1-9c71-5097053205a7")
+	)
+	(wire
+		(pts
+			(xy 35.56 160.02) (xy 40.64 160.02)
 		)
 		(stroke
 			(width 0)
@@ -5511,7 +6436,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 48.26) (xy 148.59 48.26)
+			(xy 166.37 45.72) (xy 168.91 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4c2550b-7c71-46f9-ae92-9c88709650a6")
+	)
+	(wire
+		(pts
+			(xy 152.4 48.26) (xy 154.94 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5531,13 +6466,23 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 146.05) (xy 138.43 146.05)
+			(xy 48.26 147.32) (xy 50.8 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "da288df0-f9a5-40ea-a3cd-a98bd4b70f8f")
+	)
+	(wire
+		(pts
+			(xy 68.58 165.1) (xy 68.58 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbc2c7df-cf78-49a9-bf3e-9cb5a5c45aad")
 	)
 	(wire
 		(pts
@@ -5551,7 +6496,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 127) (xy 193.04 127)
+			(xy 160.02 127) (xy 167.64 127)
 		)
 		(stroke
 			(width 0)
@@ -5571,7 +6516,27 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 102.87) (xy 99.06 102.87)
+			(xy 114.3 127) (xy 116.84 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e61ffc20-7ab0-4c15-b81b-1dcb833e3bba")
+	)
+	(wire
+		(pts
+			(xy 129.54 124.46) (xy 129.54 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e75263ad-822c-4e0c-95cf-1c8b2c71c5cb")
+	)
+	(wire
+		(pts
+			(xy 78.74 139.7) (xy 76.2 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5581,7 +6546,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 113.03) (xy 93.98 113.03)
+			(xy 68.58 149.86) (xy 71.12 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5591,7 +6556,17 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 127) (xy 185.42 127)
+			(xy 168.91 45.72) (xy 168.91 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8c48fdd-8be7-433a-b39f-78b9691de2d7")
+	)
+	(wire
+		(pts
+			(xy 157.48 127) (xy 160.02 127)
 		)
 		(stroke
 			(width 0)
@@ -5631,23 +6606,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 100.33) (xy 91.44 102.87)
+			(xy 68.58 137.16) (xy 68.58 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "efd0484a-ae02-4581-831a-76188f804f88")
-	)
-	(wire
-		(pts
-			(xy 123.19 48.26) (xy 125.73 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f05dd20a-d970-4e1d-af6b-f59e0971312f")
 	)
 	(wire
 		(pts
@@ -5661,7 +6626,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 55.88) (xy 120.65 55.88)
+			(xy 132.08 55.88) (xy 120.65 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5700,7 +6665,7 @@
 		(uuid "00d8e8d8-ef75-408a-8d02-171e56070936")
 	)
 	(label "B"
-		(at 135.89 140.97 0)
+		(at 48.26 142.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5710,7 +6675,7 @@
 		(uuid "04a2611d-a0c4-4108-be57-385354f52b63")
 	)
 	(label "~{RST}"
-		(at 93.98 113.03 0)
+		(at 71.12 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5730,7 +6695,7 @@
 		(uuid "26ca8601-0901-42f2-991f-3206fd5960c0")
 	)
 	(label "DOUT"
-		(at 269.24 127 0)
+		(at 266.7 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5740,7 +6705,7 @@
 		(uuid "286fddaf-5c50-474b-a267-e47db95febf4")
 	)
 	(label "DIN"
-		(at 162.56 127 180)
+		(at 111.76 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5770,7 +6735,7 @@
 		(uuid "54a0eb9b-2dd5-43f4-9bc8-9031a17b8cc7")
 	)
 	(label "B"
-		(at 148.59 48.26 0)
+		(at 165.1 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5820,7 +6785,7 @@
 		(uuid "969da968-0173-4840-bb04-99555562d96d")
 	)
 	(label "A"
-		(at 148.59 43.18 0)
+		(at 165.1 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5830,7 +6795,7 @@
 		(uuid "9c418e8a-b3e9-405d-b50b-01d9ecae025e")
 	)
 	(label "BOOT0"
-		(at 116.84 102.87 0)
+		(at 93.98 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5860,7 +6825,7 @@
 		(uuid "f25d56c2-df75-40a0-8fd1-74f4ddf4dba7")
 	)
 	(label "A"
-		(at 135.89 143.51 0)
+		(at 48.26 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5891,7 +6856,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00c8d1f4-67a6-4aef-9fe6-c42cda13d3a1")
-		(property "Reference" "R101"
+		(property "Reference" "R102"
 			(at 81.28 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6020,7 +6985,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R101")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -6124,7 +7089,7 @@
 				)
 			)
 		)
-		(property "LCSC#" "C108785"
+		(property "LCSC#" "C6186"
 			(at 233.68 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6177,7 +7142,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 251.46 137.16 0)
+		(at 226.06 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6188,7 +7153,7 @@
 		(fields_autoplaced yes)
 		(uuid "04ae9dc7-e23f-4df7-98f3-af64bef85e7c")
 		(property "Reference" "#PWR0132"
-			(at 251.46 143.51 0)
+			(at 226.06 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6199,7 +7164,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 251.46 142.24 0)
+			(at 226.06 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6209,7 +7174,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 137.16 0)
+			(at 226.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6220,7 +7185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 137.16 0)
+			(at 226.06 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6231,7 +7196,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 251.46 137.16 0)
+			(at 226.06 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6264,7 +7229,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0648ce4c-f135-4980-9cdd-16e8e033499c")
-		(property "Reference" "C104"
+		(property "Reference" "C105"
 			(at 222.25 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6394,7 +7359,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "C104")
+					(reference "C105")
 					(unit 1)
 				)
 			)
@@ -6402,7 +7367,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 114.3 115.57 0)
+		(at 91.44 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6413,7 +7378,7 @@
 		(fields_autoplaced yes)
 		(uuid "06d5d1cb-ee94-4882-ba91-2e4685da6ab5")
 		(property "Reference" "#PWR0110"
-			(at 114.3 121.92 0)
+			(at 91.44 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,7 +7389,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 120.65 0)
+			(at 91.44 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6434,7 +7399,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 115.57 0)
+			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6445,7 +7410,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 115.57 0)
+			(at 91.44 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6456,7 +7421,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 115.57 0)
+			(at 91.44 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6478,8 +7443,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 146.05 135.89 0)
+		(lib_id "Device:R")
+		(at 129.54 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6487,31 +7452,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "117cb938-c5b8-4a82-8bad-434c8e127784")
-		(property "Reference" "#PWR0114"
-			(at 146.05 139.7 0)
-			(hide yes)
+		(uuid "089f95d7-1849-4915-b61c-3392f77eaeed")
+		(property "Reference" "R106"
+			(at 132.08 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+5V"
-			(at 146.05 130.81 0)
+		(property "Value" "10k"
+			(at 132.08 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 146.05 135.89 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 127.762 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6522,7 +7487,154 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 135.89 0)
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C25744"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25744"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "0402WGF1002TCE"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 129.54 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "47befdb2-8899-4324-bb6b-c5ca1c4a7839")
+		)
+		(pin "1"
+			(uuid "1346fe4d-8f3c-4c8e-b2f3-69b0f5258026")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 58.42 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "117cb938-c5b8-4a82-8bad-434c8e127784")
+		(property "Reference" "#PWR0105"
+			(at 58.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 58.42 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6533,7 +7645,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 146.05 135.89 0)
+			(at 58.42 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6548,7 +7660,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0114")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -6677,7 +7789,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1856c6b3-0086-41bd-b2e7-ae16a3c6f21b")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0137"
 			(at 250.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6736,7 +7848,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0130")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -6888,6 +8000,237 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 256.54 124.46 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c1c3a78-495b-4fe9-8602-2a132da84c53")
+		(property "Reference" "Q102"
+			(at 256.54 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 256.54 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 258.445 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 256.54 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C7420339"
+			(at 256.54 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 256.54 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C7420339"
+			(at 256.54 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "BSS138"
+			(at 256.54 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "hongjiacheng"
+			(at 256.54 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 256.54 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e6f497d3-9f1e-4af3-a826-825d3b615cfe")
+		)
+		(pin "1"
+			(uuid "463e946c-beb9-4b54-9b01-e0b684ddbee5")
+		)
+		(pin "3"
+			(uuid "2c3a8993-c102-4c19-abe4-edb5fbe932ee")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "Q102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 248.92 114.3 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1c5af4dc-c56c-4838-96a5-fb875c215cf1")
+		(property "Reference" "#PWR0136"
+			(at 248.92 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 248.92 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36943932-f709-4b95-905f-4855c6a3bbff")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0136")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 243.84 44.45 0)
 		(unit 1)
@@ -6899,7 +8242,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20851eb3-523d-4488-9302-7f1df2b5403a")
-		(property "Reference" "C105"
+		(property "Reference" "C106"
 			(at 247.65 42.2909 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7029,7 +8372,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "C105")
+					(reference "C106")
 					(unit 1)
 				)
 			)
@@ -7037,7 +8380,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 91.44 106.68 0)
+		(at 68.58 143.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7047,8 +8390,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20e0d6f8-3f83-4e07-ab4c-8da1328ca46c")
-		(property "Reference" "R102"
-			(at 93.98 105.4099 0)
+		(property "Reference" "R101"
+			(at 71.12 142.2399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7059,7 +8402,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 93.98 107.9499 0)
+			(at 71.12 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7070,7 +8413,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 89.662 106.68 90)
+			(at 66.802 143.51 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7081,7 +8424,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +8435,8 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7102,7 +8446,7 @@
 			)
 		)
 		(property "assemble" "y"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7113,7 +8457,7 @@
 			)
 		)
 		(property "Distributor" "JLCPCB"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7124,7 +8468,7 @@
 			)
 		)
 		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7135,7 +8479,7 @@
 			)
 		)
 		(property "DistribPart#" "C25741"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7146,7 +8490,7 @@
 			)
 		)
 		(property "LCSC#" "C25741"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7157,7 +8501,7 @@
 			)
 		)
 		(property "ManuPart#" "0402WGF1003TCE"
-			(at 91.44 106.68 0)
+			(at 68.58 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7176,84 +8520,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 190.5 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23210a1b-3b97-48e9-8239-095739242f9e")
-		(property "Reference" "#PWR0117"
-			(at 190.5 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 190.5 30.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 190.5 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "966d1ed6-e32f-45cd-b900-c001306c7cd1")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0117")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -7261,7 +8528,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 118.11 140.97 0)
+		(at 30.48 142.24 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7272,8 +8539,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25852964-e2e8-4a1e-a4bd-d5eb861607e1")
-		(property "Reference" "J102"
-			(at 118.11 132.08 0)
+		(property "Reference" "J101"
+			(at 30.48 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7283,7 +8550,7 @@
 			)
 		)
 		(property "Value" "IN"
-			(at 118.11 134.62 0)
+			(at 30.48 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7293,7 +8560,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7304,7 +8571,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +8582,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7325,7 +8592,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7336,7 +8603,7 @@
 			)
 		)
 		(property "DistribPart#" "ZL201-04G"
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7347,7 +8614,7 @@
 			)
 		)
 		(property "Distributor" "TME"
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7358,7 +8625,7 @@
 			)
 		)
 		(property "ManuPart#" "DS1021-1*4SF11-B"
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7369,7 +8636,7 @@
 			)
 		)
 		(property "Manufacture" "CONNFLY"
-			(at 118.11 140.97 0)
+			(at 30.48 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,1057 +8661,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B")
-		(at 226.06 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "285b7c5a-cad1-4fb9-b36f-ca7a86d4e92d")
-		(property "Reference" "D105"
-			(at 237.49 122.6693 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B"
-			(at 237.49 125.2093 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 227.33 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 228.6 136.525 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "12mA RGB SMD,5x5mm Light Emitting Diodes (LED) ROHS"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "assemble" "y"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "JLCPCB"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DistribPart#" "C2761795"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C2761795"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ManuPart#" "WS2812B-B/W"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture" "Worldsemi"
-			(at 226.06 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "740a6887-87bd-4c2b-b32d-efdcfcbee5ca")
-		)
-		(pin "2"
-			(uuid "cf847182-e325-4d34-b8b5-4bf2f7acfce5")
-		)
-		(pin "3"
-			(uuid "2306d8f1-0f9e-4e3f-a822-b0b3b53d1382")
-		)
-		(pin "4"
-			(uuid "a961c432-502d-457f-96fe-ed02bc653d72")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "D105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 101.6 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "28aefc84-1f0c-415b-b337-ae32b0353648")
-		(property "Reference" "#PWR0109"
-			(at 101.6 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 101.6 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 101.6 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02c4ef9f-8aad-48f1-ade4-623fe10d0d87")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 224.79 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3652883f-71f9-448a-b4a7-318692831cdf")
-		(property "Reference" "#PWR0124"
-			(at 224.79 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 224.79 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 224.79 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a9daf844-26c4-42eb-a3e8-444a9a58e73e")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0124")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 251.46 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c24ac5e-07ff-478d-aead-6843d5c340ca")
-		(property "Reference" "#PWR0131"
-			(at 251.46 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 251.46 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd20d9e3-c4e6-4184-9875-969ca0d1c4e8")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 114.3 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ff9aabc-2bb7-4d7e-b2b0-c42f3715d28d")
-		(property "Reference" "R103"
-			(at 116.84 107.9499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 116.84 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 112.522 109.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 114.3 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "assemble" "y"
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "JLCPCB"
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DistribPart#" "C25741"
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C25741"
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ManuPart#" "0402WGF1003TCE"
-			(at 114.3 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d84a618-dae5-4307-9e38-868571bbebfe")
-		)
-		(pin "2"
-			(uuid "eb61588e-4a64-4e8d-b26f-f3eb7fdfc522")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 101.6 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "40cb017d-f84f-4cd6-88a9-5f6045562f37")
-		(property "Reference" "#PWR0108"
-			(at 101.6 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 101.6 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 101.6 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7e115c0-f245-445a-af4e-0bfb0ca9b713")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:BAT60A")
-		(at 139.7 138.43 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "43ccf61a-530b-42c2-96ff-0ad71a8eca7f")
-		(property "Reference" "D101"
-			(at 140.0175 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAT60A"
-			(at 140.0175 134.62 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 139.7 133.985 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BAT60ASERIES-DS-v01_01-en.pdf?fileId=db3a304313d846880113def70c9304a9"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "600μA@8V 10V Single 3A 300mV@1A SOD-323 Schottky Barrier Diodes (SBD) ROHS"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "assemble" "y"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "JLCPCB"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DistribPart#" "C520634"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C520634"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ManuPart#" "BAT60AE6327H"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture" "Infineon Technologies"
-			(at 139.7 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "90f62ab4-3b57-4e43-92c1-505510d0ded2")
-		)
-		(pin "2"
-			(uuid "16d6f63e-45f7-4a9b-9d52-d6e5ac869383")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "D101")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 118.11 158.75 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "449ccf2a-8496-4ab0-ae2b-7ca5fce0f446")
-		(property "Reference" "J103"
-			(at 118.11 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OUT"
-			(at 118.11 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "assemble" "n"
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DistribPart#" "ZL201-04G"
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "TME"
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ManuPart#" "DS1021-1*4SF11-B"
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture" "CONNFLY"
-			(at 118.11 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7da014b6-9954-4c1b-89e7-5561d82fd1c4")
-		)
-		(pin "2"
-			(uuid "18bc81b1-f680-424e-9754-a37457220476")
-		)
-		(pin "3"
-			(uuid "1fa7f7a1-b254-48cd-ae1f-44c729c1fd54")
-		)
-		(pin "4"
-			(uuid "babece34-4d01-4536-ba3a-40e5300d8928")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J103")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B")
-		(at 175.26 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4713d2a5-700c-4223-8e8c-bc814fca4fb1")
-		(property "Reference" "D102"
-			(at 186.69 122.6693 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B"
-			(at 186.69 125.2093 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 176.53 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 177.8 136.525 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "12mA RGB SMD,5x5mm Light Emitting Diodes (LED) ROHS"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "assemble" "y"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor" "JLCPCB"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DistribPart#" "C2761795"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC#" "C2761795"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ManuPart#" "WS2812B-B/W"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture" "Worldsemi"
-			(at 175.26 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3ada789a-8253-4c52-ac20-d30b9efe4f49")
-		)
-		(pin "2"
-			(uuid "a4ccff6b-8aca-4df0-a4d8-195b1f165632")
-		)
-		(pin "3"
-			(uuid "f5879ab2-b938-41a3-ab1b-ec5c0551f7a8")
-		)
-		(pin "4"
-			(uuid "340a1653-d3fe-441a-a00c-6fadb8816e05")
-		)
-		(instances
-			(project "LEDcube"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "D102")
+					(reference "J101")
 					(unit 1)
 				)
 			)
@@ -8461,8 +8678,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "491fa055-d3b9-464e-a08b-cf4fbe92015f")
-		(property "Reference" "D104"
+		(uuid "285b7c5a-cad1-4fb9-b36f-ca7a86d4e92d")
+		(property "Reference" "D106"
 			(at 212.09 122.6693 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8584,6 +8801,1211 @@
 			)
 		)
 		(pin "1"
+			(uuid "740a6887-87bd-4c2b-b32d-efdcfcbee5ca")
+		)
+		(pin "2"
+			(uuid "cf847182-e325-4d34-b8b5-4bf2f7acfce5")
+		)
+		(pin "3"
+			(uuid "2306d8f1-0f9e-4e3f-a822-b0b3b53d1382")
+		)
+		(pin "4"
+			(uuid "a961c432-502d-457f-96fe-ed02bc653d72")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "D106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "28aefc84-1f0c-415b-b337-ae32b0353648")
+		(property "Reference" "#PWR0112"
+			(at 101.6 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02c4ef9f-8aad-48f1-ade4-623fe10d0d87")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 224.79 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3652883f-71f9-448a-b4a7-318692831cdf")
+		(property "Reference" "#PWR0130"
+			(at 224.79 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 224.79 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 224.79 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9daf844-26c4-42eb-a3e8-444a9a58e73e")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39f232cf-39aa-45d5-a782-96e4c4a1a6cc")
+		(property "Reference" "#PWR0120"
+			(at 168.91 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6171c70-213d-4b8f-8744-d73e7d77946d")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 226.06 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c24ac5e-07ff-478d-aead-6843d5c340ca")
+		(property "Reference" "#PWR0131"
+			(at 226.06 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 226.06 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd20d9e3-c4e6-4184-9875-969ca0d1c4e8")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0131")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 91.44 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ff9aabc-2bb7-4d7e-b2b0-c42f3715d28d")
+		(property "Reference" "R103"
+			(at 93.98 144.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 93.98 147.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 89.662 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C25741"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25741"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "0402WGF1003TCE"
+			(at 91.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d84a618-dae5-4307-9e38-868571bbebfe")
+		)
+		(pin "2"
+			(uuid "eb61588e-4a64-4e8d-b26f-f3eb7fdfc522")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 101.6 33.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40cb017d-f84f-4cd6-88a9-5f6045562f37")
+		(property "Reference" "#PWR0111"
+			(at 101.6 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 101.6 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 101.6 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7e115c0-f245-445a-af4e-0bfb0ca9b713")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:BAT60A")
+		(at 52.07 139.7 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43ccf61a-530b-42c2-96ff-0ad71a8eca7f")
+		(property "Reference" "D101"
+			(at 52.3875 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAT60A"
+			(at 52.3875 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 52.07 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-BAT60ASERIES-DS-v01_01-en.pdf?fileId=db3a304313d846880113def70c9304a9"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "600μA@8V 10V Single 3A 300mV@1A SOD-323 Schottky Barrier Diodes (SBD) ROHS"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C520634"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C520634"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "BAT60AE6327H"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "Infineon Technologies"
+			(at 52.07 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90f62ab4-3b57-4e43-92c1-505510d0ded2")
+		)
+		(pin "2"
+			(uuid "16d6f63e-45f7-4a9b-9d52-d6e5ac869383")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "D101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 30.48 160.02 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "449ccf2a-8496-4ab0-ae2b-7ca5fce0f446")
+		(property "Reference" "J102"
+			(at 30.48 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OUT"
+			(at 30.48 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "n"
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "ZL201-04G"
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "TME"
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "DS1021-1*4SF11-B"
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "CONNFLY"
+			(at 30.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7da014b6-9954-4c1b-89e7-5561d82fd1c4")
+		)
+		(pin "2"
+			(uuid "18bc81b1-f680-424e-9754-a37457220476")
+		)
+		(pin "3"
+			(uuid "1fa7f7a1-b254-48cd-ae1f-44c729c1fd54")
+		)
+		(pin "4"
+			(uuid "babece34-4d01-4536-ba3a-40e5300d8928")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 149.86 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4713d2a5-700c-4223-8e8c-bc814fca4fb1")
+		(property "Reference" "D102"
+			(at 161.29 122.6693 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 161.29 125.2093 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 151.13 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 152.4 136.525 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "12mA RGB SMD,5x5mm Light Emitting Diodes (LED) ROHS"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C2761795"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2761795"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "WS2812B-B/W"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "Worldsemi"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ada789a-8253-4c52-ac20-d30b9efe4f49")
+		)
+		(pin "2"
+			(uuid "a4ccff6b-8aca-4df0-a4d8-195b1f165632")
+		)
+		(pin "3"
+			(uuid "f5879ab2-b938-41a3-ab1b-ec5c0551f7a8")
+		)
+		(pin "4"
+			(uuid "340a1653-d3fe-441a-a00c-6fadb8816e05")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 190.5 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47b31bed-9899-4330-9866-df755df57161")
+		(property "Reference" "#PWR0123"
+			(at 190.5 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 190.5 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 35.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4d2b7c1-2730-432e-b289-f63ad979990b")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 175.26 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "491fa055-d3b9-464e-a08b-cf4fbe92015f")
+		(property "Reference" "D104"
+			(at 186.69 122.6693 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 186.69 125.2093 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 176.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 177.8 136.525 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "12mA RGB SMD,5x5mm Light Emitting Diodes (LED) ROHS"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C2761795"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C2761795"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "WS2812B-B/W"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "Worldsemi"
+			(at 175.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
 			(uuid "30724bc2-9409-4ff9-9f1d-57420da965e0")
 		)
 		(pin "2"
@@ -8605,6 +10027,232 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3V3")
+		(at 264.16 111.76 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d76652e-83ec-477d-88b0-01da6419caad")
+		(property "Reference" "#PWR0140"
+			(at 264.16 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 264.16 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 264.16 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c5812dc-7bd4-44a6-8c1f-268a846ff7d9")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 248.92 120.65 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f17b5dc-62f6-459c-9c71-b1dd6533c9f8")
+		(property "Reference" "R108"
+			(at 246.38 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 246.38 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 250.698 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C25744"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25744"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "0402WGF1002TCE"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 248.92 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f668265b-3b50-4493-ab82-ee7f6e66ce31")
+		)
+		(pin "1"
+			(uuid "ed1cefe2-d0cb-4eb5-acf7-2d4dca59b4af")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 67.31 64.77 0)
 		(unit 1)
@@ -8616,7 +10264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53edf533-09f0-40c8-98db-94672f47e464")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0106"
 			(at 67.31 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8675,7 +10323,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0104")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -8693,7 +10341,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "542d3387-e98c-449d-a58e-e9e56dd27d7d")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0133"
 			(at 233.68 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8752,7 +10400,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0127")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -8760,7 +10408,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
-		(at 251.46 127 0)
+		(at 226.06 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8770,8 +10418,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5533596c-bd51-4c91-bd91-4e04b1f3598b")
-		(property "Reference" "D106"
-			(at 262.89 122.6693 0)
+		(property "Reference" "D107"
+			(at 237.49 122.6693 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8781,7 +10429,7 @@
 			)
 		)
 		(property "Value" "WS2812B"
-			(at 262.89 125.2093 0)
+			(at 237.49 125.2093 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8791,7 +10439,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 252.73 134.62 0)
+			(at 227.33 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8803,7 +10451,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 254 136.525 0)
+			(at 228.6 136.525 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8815,7 +10463,7 @@
 			)
 		)
 		(property "Description" "12mA RGB SMD,5x5mm Light Emitting Diodes (LED) ROHS"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8826,7 +10474,7 @@
 			)
 		)
 		(property "assemble" "y"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8837,7 +10485,7 @@
 			)
 		)
 		(property "Distributor" "JLCPCB"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8848,7 +10496,7 @@
 			)
 		)
 		(property "DistribPart#" "C2761795"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8859,7 +10507,7 @@
 			)
 		)
 		(property "LCSC#" "C2761795"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8870,7 +10518,7 @@
 			)
 		)
 		(property "ManuPart#" "WS2812B-B/W"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +10529,7 @@
 			)
 		)
 		(property "Manufacture" "Worldsemi"
-			(at 251.46 127 0)
+			(at 226.06 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8906,7 +10554,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "D106")
+					(reference "D107")
 					(unit 1)
 				)
 			)
@@ -8924,7 +10572,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58f5c2a1-523b-4d94-9906-cc67846c78b4")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0129"
 			(at 218.44 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8983,7 +10631,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0123")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -9001,7 +10649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d00a49c-7bf7-4057-8071-b2aada3b68da")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0134"
 			(at 237.49 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -9060,7 +10708,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0128")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -9189,7 +10837,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e132854-e527-473a-ba69-be966c278430")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR0138"
 			(at 254 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9248,7 +10896,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0133")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -9256,7 +10904,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 175.26 137.16 0)
+		(at 149.86 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9266,8 +10914,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f060d25-d5c7-455c-ac29-d4aecca08de9")
-		(property "Reference" "#PWR0116"
-			(at 175.26 143.51 0)
+		(property "Reference" "#PWR0119"
+			(at 149.86 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9278,7 +10926,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 142.24 0)
+			(at 149.86 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9288,7 +10936,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 137.16 0)
+			(at 149.86 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9299,7 +10947,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 137.16 0)
+			(at 149.86 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9310,7 +10958,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 175.26 137.16 0)
+			(at 149.86 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9325,7 +10973,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0116")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -9333,7 +10981,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 261.62 129.54 180)
+		(at 236.22 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9344,7 +10992,7 @@
 		(fields_autoplaced yes)
 		(uuid "62745c42-4b66-484a-a41e-e6bf152bdf99")
 		(property "Reference" "TP105"
-			(at 264.16 131.5719 0)
+			(at 238.76 131.5719 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9355,7 +11003,7 @@
 			)
 		)
 		(property "Value" "DOUT"
-			(at 264.16 134.1119 0)
+			(at 238.76 134.1119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9366,7 +11014,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 256.54 129.54 0)
+			(at 231.14 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9377,7 +11025,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 129.54 0)
+			(at 231.14 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9388,7 +11036,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 261.62 129.54 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9399,7 +11047,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 261.62 129.54 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9410,7 +11058,7 @@
 			)
 		)
 		(property "ManuPart#" "---"
-			(at 261.62 129.54 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9421,7 +11069,7 @@
 			)
 		)
 		(property "Manufacture" "---"
-			(at 261.62 129.54 0)
+			(at 236.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9597,7 +11245,7 @@
 	)
 	(symbol
 		(lib_id "Interface_UART:SP3485CN")
-		(at 135.89 50.8 0)
+		(at 142.24 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9607,7 +11255,7 @@
 		(dnp no)
 		(uuid "6525acf4-a550-4c99-8a3e-a079189b5aa2")
 		(property "Reference" "U102"
-			(at 138.43 34.798 0)
+			(at 144.78 34.798 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9618,7 +11266,7 @@
 			)
 		)
 		(property "Value" "SP3485CN"
-			(at 138.43 36.83 0)
+			(at 144.78 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9629,7 +11277,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 162.56 59.69 0)
+			(at 168.91 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9641,7 +11289,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.icbase.com/pdf/SPX/SPX00480106.pdf"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9652,7 +11300,7 @@
 			)
 		)
 		(property "Description" "10Mbps RS485 1/1 Transceiver SOIC-8_150mil RS-485/RS-422 ICs ROHS"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9663,7 +11311,7 @@
 			)
 		)
 		(property "assemble" "y"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9674,7 +11322,7 @@
 			)
 		)
 		(property "Distributor" "JLCPCB"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9685,7 +11333,7 @@
 			)
 		)
 		(property "DistribPart#" "C8963"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9696,7 +11344,7 @@
 			)
 		)
 		(property "LCSC#" "C8963"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9707,7 +11355,7 @@
 			)
 		)
 		(property "ManuPart#" "SP3485EN-L/TR"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9718,7 +11366,7 @@
 			)
 		)
 		(property "Manufacture" "MaxLinear"
-			(at 135.89 50.8 0)
+			(at 142.24 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9763,7 +11411,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 175.26 116.84 0)
+		(at 149.86 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9773,8 +11421,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6873a01f-39d3-47ae-a47c-76dc6d3ac34d")
-		(property "Reference" "#PWR0115"
-			(at 175.26 120.65 0)
+		(property "Reference" "#PWR0118"
+			(at 149.86 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9785,7 +11433,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 175.26 111.76 0)
+			(at 149.86 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9795,7 +11443,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 116.84 0)
+			(at 149.86 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9806,7 +11454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 116.84 0)
+			(at 149.86 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9817,7 +11465,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 175.26 116.84 0)
+			(at 149.86 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9832,7 +11480,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0115")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -9840,7 +11488,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 137.16 0)
+		(at 175.26 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9850,8 +11498,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69f62579-6184-4042-983f-4813ac79ed5e")
-		(property "Reference" "#PWR0119"
-			(at 200.66 143.51 0)
+		(property "Reference" "#PWR0122"
+			(at 175.26 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,7 +11510,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 142.24 0)
+			(at 175.26 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9872,7 +11520,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 137.16 0)
+			(at 175.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9883,7 +11531,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 137.16 0)
+			(at 175.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9894,7 +11542,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 137.16 0)
+			(at 175.26 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9909,7 +11557,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0119")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -9927,7 +11575,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a1b2a05-ce9b-44cd-bd78-7fb61fd31aad")
-		(property "Reference" "R104"
+		(property "Reference" "R107"
 			(at 193.04 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10057,7 +11705,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "R104")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -10065,7 +11713,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 148.59 0)
+		(at 48.26 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10075,8 +11723,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cd20d96-a29d-4707-9053-02733964ddc5")
-		(property "Reference" "#PWR0113"
-			(at 135.89 154.94 0)
+		(property "Reference" "#PWR0101"
+			(at 48.26 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10087,7 +11735,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 153.67 0)
+			(at 48.26 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10097,7 +11745,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 148.59 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10108,7 +11756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 148.59 0)
+			(at 48.26 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10119,7 +11767,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 148.59 0)
+			(at 48.26 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10134,7 +11782,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0113")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -10152,7 +11800,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e344678-e751-4f17-9459-2ae5207f10a9")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0127"
 			(at 208.28 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -10211,7 +11859,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0121")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -10219,7 +11867,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 106.68 102.87 0)
+		(at 83.82 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10230,7 +11878,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f20a5c9-28ca-42a6-9423-69d68d37c253")
 		(property "Reference" "JP102"
-			(at 106.68 96.52 0)
+			(at 83.82 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10240,7 +11888,7 @@
 			)
 		)
 		(property "Value" "BOOT0"
-			(at 106.68 99.06 0)
+			(at 83.82 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10250,7 +11898,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 106.68 102.87 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10261,7 +11909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 102.87 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10272,7 +11920,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 106.68 102.87 0)
+			(at 83.82 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10282,7 +11930,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 106.68 102.87 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10293,7 +11941,7 @@
 			)
 		)
 		(property "ManuPart#" "---"
-			(at 106.68 102.87 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10304,7 +11952,7 @@
 			)
 		)
 		(property "Manufacture" "---"
-			(at 106.68 102.87 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10330,6 +11978,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 129.54 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7178382f-9a03-4feb-8f61-d00c80b178c7")
+		(property "Reference" "#PWR0114"
+			(at 129.54 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52d714de-66c8-40e8-8927-8feb6c66a798")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 254 44.45 180)
 		(unit 1)
@@ -10341,7 +12066,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72d1fc2e-087b-425a-bf4e-b7a36268b0b4")
-		(property "Reference" "C106"
+		(property "Reference" "C107"
 			(at 257.81 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10471,7 +12196,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "C106")
+					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -10479,7 +12204,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 185.42 129.54 180)
+		(at 160.02 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10490,7 +12215,7 @@
 		(fields_autoplaced yes)
 		(uuid "7567c65a-8bd9-40c7-aa71-28c37dc4f649")
 		(property "Reference" "TP102"
-			(at 187.96 131.5719 0)
+			(at 162.56 131.5719 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10501,7 +12226,7 @@
 			)
 		)
 		(property "Value" "LED1"
-			(at 187.96 134.1119 0)
+			(at 162.56 134.1119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10512,7 +12237,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 180.34 129.54 0)
+			(at 154.94 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10523,7 +12248,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 129.54 0)
+			(at 154.94 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10534,7 +12259,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 185.42 129.54 0)
+			(at 160.02 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10545,7 +12270,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 185.42 129.54 0)
+			(at 160.02 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10556,7 +12281,7 @@
 			)
 		)
 		(property "ManuPart#" "---"
-			(at 185.42 129.54 0)
+			(at 160.02 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10567,7 +12292,7 @@
 			)
 		)
 		(property "Manufacture" "---"
-			(at 185.42 129.54 0)
+			(at 160.02 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10602,7 +12327,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7bfcd703-76b3-4a8f-bf62-d3467d1914e6")
-		(property "Reference" "J101"
+		(property "Reference" "J103"
 			(at 45.72 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10686,15 +12411,15 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J101")
+					(reference "J103")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 165.1 124.46 0)
+		(lib_id "Device:R")
+		(at 264.16 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10702,9 +12427,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "7d3050e5-49af-49d4-a2a0-cf297ffae2a1")
-		(property "Reference" "TP101"
-			(at 163.576 116.586 0)
+		(uuid "7c5560ee-5147-4584-b7ff-840ee4cbc248")
+		(property "Reference" "R109"
+			(at 266.7 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10714,8 +12439,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DIN"
-			(at 163.576 119.126 0)
+		(property "Value" "10k"
+			(at 266.7 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10725,8 +12450,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 170.18 124.46 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 262.382 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10737,7 +12462,154 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 124.46 0)
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C25744"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25744"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "0402WGF1002TCE"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 264.16 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "33415343-711d-46e8-bd19-9d2cf0c32c46")
+		)
+		(pin "1"
+			(uuid "64778f03-9363-4f06-b521-c85a931affd3")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 139.7 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d3050e5-49af-49d4-a2a0-cf297ffae2a1")
+		(property "Reference" "TP101"
+			(at 138.176 116.586 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DIN"
+			(at 138.176 119.126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 144.78 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10748,7 +12620,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 165.1 124.46 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10759,7 +12631,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 165.1 124.46 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10770,7 +12642,7 @@
 			)
 		)
 		(property "ManuPart#" "---"
-			(at 165.1 124.46 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10781,7 +12653,7 @@
 			)
 		)
 		(property "Manufacture" "---"
-			(at 165.1 124.46 0)
+			(at 139.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10967,7 +12839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92ec2c0a-1d0e-42b1-87e6-51ec2f1cd8aa")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0139"
 			(at 254 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11026,7 +12898,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0134")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -11044,7 +12916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9496ce2c-7e79-408e-b999-bff00e879fa5")
-		(property "Reference" "C103"
+		(property "Reference" "C104"
 			(at 212.09 42.2909 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11174,7 +13046,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "C103")
+					(reference "C104")
 					(unit 1)
 				)
 			)
@@ -11182,7 +13054,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 68.58 0)
+		(at 142.24 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11192,8 +13064,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94b37377-3142-4863-a0f2-5377b5a279db")
-		(property "Reference" "#PWR0112"
-			(at 135.89 74.93 0)
+		(property "Reference" "#PWR0117"
+			(at 142.24 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11204,7 +13076,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 73.66 0)
+			(at 142.24 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11214,7 +13086,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 68.58 0)
+			(at 142.24 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11225,7 +13097,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 68.58 0)
+			(at 142.24 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11236,7 +13108,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 68.58 0)
+			(at 142.24 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11251,7 +13123,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0112")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -11259,7 +13131,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 135.89 33.02 0)
+		(at 142.24 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11269,8 +13141,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "950497b0-7246-40ba-b757-113d53f0e001")
-		(property "Reference" "#PWR0111"
-			(at 135.89 36.83 0)
+		(property "Reference" "#PWR0116"
+			(at 142.24 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11281,7 +13153,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 135.89 27.94 0)
+			(at 142.24 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11291,7 +13163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 33.02 0)
+			(at 142.24 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11302,7 +13174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 33.02 0)
+			(at 142.24 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11313,7 +13185,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 33.02 0)
+			(at 142.24 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11328,7 +13200,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0111")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -11336,7 +13208,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 200.66 116.84 0)
+		(at 175.26 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11346,8 +13218,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "997d43ac-1b3c-440e-9afe-6de45f2a7078")
-		(property "Reference" "#PWR0118"
-			(at 200.66 120.65 0)
+		(property "Reference" "#PWR0121"
+			(at 175.26 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11358,7 +13230,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 200.66 111.76 0)
+			(at 175.26 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11368,7 +13240,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 116.84 0)
+			(at 175.26 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11379,7 +13251,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 116.84 0)
+			(at 175.26 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11390,7 +13262,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 200.66 116.84 0)
+			(at 175.26 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11405,7 +13277,84 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0118")
+					(reference "#PWR0121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 114.3 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d8326d2-6576-40b6-991c-6e7b7f0cf476")
+		(property "Reference" "#PWR0113"
+			(at 114.3 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 114.3 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "282f5861-cc64-4c47-8439-dca8b40d69e5")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -11557,8 +13506,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 236.22 129.54 180)
+		(lib_id "Diode:SM712_SOT23")
+		(at 162.56 45.72 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11566,32 +13515,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ad81c3d9-464f-4bfc-a5a1-a6c800c1c406")
-		(property "Reference" "TP104"
-			(at 238.76 131.5719 0)
+		(uuid "ac288ddf-df03-496c-b794-4db57f6a385e")
+		(property "Reference" "D103"
+			(at 169.926 38.862 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "LED3"
-			(at 238.76 134.1119 0)
+		(property "Value" "SM712_SOT23"
+			(at 178.054 41.148 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 231.14 129.54 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 171.45 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11601,8 +13549,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 231.14 129.54 0)
+		(property "Datasheet" "https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf"
+			(at 162.56 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11612,8 +13560,8 @@
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 236.22 129.54 0)
+		(property "Description" "7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"
+			(at 162.56 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11623,8 +13571,8 @@
 				)
 			)
 		)
-		(property "assemble" "n"
-			(at 236.22 129.54 0)
+		(property "DistribPart#" "C32677"
+			(at 162.56 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11634,8 +13582,8 @@
 				)
 			)
 		)
-		(property "ManuPart#" "---"
-			(at 236.22 129.54 0)
+		(property "Distributor" "JLCPCB"
+			(at 162.56 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11645,8 +13593,41 @@
 				)
 			)
 		)
-		(property "Manufacture" "---"
-			(at 236.22 129.54 0)
+		(property "LCSC#" "C32677"
+			(at 162.56 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "PSM712-LF-T7"
+			(at 162.56 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "ProTek Devices"
+			(at 162.56 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 162.56 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11657,7 +13638,125 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b6cc1a6-1723-43e2-a774-8dd9f017a0d8")
+			(uuid "2af8742b-5736-43a7-8839-8611b28a106a")
+		)
+		(pin "3"
+			(uuid "de0d6e1c-1b7e-4b57-8308-6ee12d476fae")
+		)
+		(pin "2"
+			(uuid "97f603b9-b324-4e08-86d6-2e40cc541084")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 210.82 129.54 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad81c3d9-464f-4bfc-a5a1-a6c800c1c406")
+		(property "Reference" "TP104"
+			(at 213.36 131.5719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED3"
+			(at 213.36 134.1119 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 205.74 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "n"
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "---"
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "---"
+			(at 210.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b6cc1a6-1723-43e2-a774-8dd9f017a0d9")
 		)
 		(instances
 			(project "LEDcube"
@@ -11680,7 +13779,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adb2805b-9bd1-4d46-a6d7-03845b06f98b")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0128"
 			(at 212.09 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -11739,7 +13838,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0122")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -11868,7 +13967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b49a5aa0-cf9d-4ee1-afe1-cabd88baaa59")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0103"
 			(at 53.34 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11927,7 +14026,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0102")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -11935,7 +14034,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 226.06 137.16 0)
+		(at 200.66 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11945,8 +14044,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba462a62-4f43-466f-9785-096e684a667f")
-		(property "Reference" "#PWR0126"
-			(at 226.06 143.51 0)
+		(property "Reference" "#PWR0125"
+			(at 200.66 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11957,7 +14056,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 226.06 142.24 0)
+			(at 200.66 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11967,7 +14066,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 137.16 0)
+			(at 200.66 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11978,7 +14077,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 137.16 0)
+			(at 200.66 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11989,7 +14088,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 137.16 0)
+			(at 200.66 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12004,7 +14103,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0126")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -12022,7 +14121,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c43cfed9-d8a9-46f5-9974-e0989a10c8df")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0104"
 			(at 54.61 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -12081,7 +14180,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0103")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -12089,7 +14188,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 138.43 146.05 270)
+		(at 50.8 147.32 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12100,7 +14199,7 @@
 		(fields_autoplaced yes)
 		(uuid "cdb6ebdf-c356-49f6-8174-d0b003e51a70")
 		(property "Reference" "#FLG0101"
-			(at 140.335 146.05 0)
+			(at 52.705 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12111,7 +14210,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 142.24 146.0499 90)
+			(at 54.61 147.3199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12122,7 +14221,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 146.05 0)
+			(at 50.8 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12133,7 +14232,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 146.05 0)
+			(at 50.8 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12144,7 +14243,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 138.43 146.05 0)
+			(at 50.8 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12166,8 +14265,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 226.06 116.84 0)
+		(lib_id "Device:R")
+		(at 129.54 62.23 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12175,31 +14275,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cf058f25-2bad-4c49-a0c4-f059825c427f")
-		(property "Reference" "#PWR0125"
-			(at 226.06 120.65 0)
-			(hide yes)
+		(uuid "ce9ced66-4330-4ac4-a352-42ed387b464f")
+		(property "Reference" "R105"
+			(at 127 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+5V"
-			(at 226.06 111.76 0)
+		(property "Value" "10k"
+			(at 127 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 226.06 116.84 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 131.318 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12210,7 +14310,154 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 116.84 0)
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C25744"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25744"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "0402WGF1002TCE"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 129.54 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2b10e3b6-5b88-4336-beba-6221d4620cdd")
+		)
+		(pin "1"
+			(uuid "7ac6c173-60f4-474e-9128-1ceb5f507b55")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 200.66 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf058f25-2bad-4c49-a0c4-f059825c427f")
+		(property "Reference" "#PWR0124"
+			(at 200.66 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 200.66 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12221,7 +14468,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 116.84 0)
+			(at 200.66 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12236,7 +14483,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0125")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -12244,7 +14491,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 91.44 120.65 270)
+		(at 68.58 157.48 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12255,7 +14502,7 @@
 		(fields_autoplaced yes)
 		(uuid "d14e599f-554f-4566-9799-7ac2e13eb6a7")
 		(property "Reference" "JP101"
-			(at 93.98 119.3799 90)
+			(at 71.12 156.2099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12266,7 +14513,7 @@
 			)
 		)
 		(property "Value" "NRST"
-			(at 93.98 121.9199 90)
+			(at 71.12 158.7499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12277,7 +14524,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 91.44 120.65 0)
+			(at 68.58 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12288,7 +14535,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 120.65 0)
+			(at 68.58 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12299,7 +14546,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 91.44 120.65 0)
+			(at 68.58 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12309,7 +14556,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 91.44 120.65 0)
+			(at 68.58 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12320,7 +14567,7 @@
 			)
 		)
 		(property "ManuPart#" "---"
-			(at 91.44 120.65 90)
+			(at 68.58 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12331,7 +14578,7 @@
 			)
 		)
 		(property "Manufacture" "---"
-			(at 91.44 120.65 90)
+			(at 68.58 157.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12358,7 +14605,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 99.06 100.33 0)
+		(at 76.2 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12368,8 +14615,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d39d6b39-21bc-4902-91b3-f97299af8578")
-		(property "Reference" "#PWR0107"
-			(at 99.06 104.14 0)
+		(property "Reference" "#PWR0109"
+			(at 76.2 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12380,7 +14627,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 99.06 95.25 0)
+			(at 76.2 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12390,7 +14637,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 100.33 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12401,7 +14648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 100.33 0)
+			(at 76.2 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12412,7 +14659,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 99.06 100.33 0)
+			(at 76.2 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12427,7 +14674,155 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0107")
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 63.5 157.48 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7dff717-786f-46ab-97a3-4995282c8c7f")
+		(property "Reference" "C103"
+			(at 59.69 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 59.69 158.7499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 64.4652 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "16V 100nF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C1525"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C1525"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "CL05B104KO5NNNC"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "Samsung Electro-Mechanics"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0c70140-7a0d-4942-8af8-8f9eae4307b9")
+		)
+		(pin "2"
+			(uuid "181ea907-5287-4e2e-b0fb-df8ef50c963f")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -12620,6 +15015,235 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 129.54 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "decf4312-005c-49a9-8af0-772d235a34c8")
+		(property "Reference" "#PWR0115"
+			(at 129.54 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 129.54 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "701030f0-4934-4663-9902-1033e1a5227a")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:BSS138")
+		(at 121.92 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3a0e4ab-f308-4f02-8f7d-84c6f4c5ec2d")
+		(property "Reference" "Q101"
+			(at 121.92 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 121.92 133.35 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 120.015 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 118.11 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+			(at 121.92 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C7420339"
+			(at 121.92 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 121.92 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C7420339"
+			(at 121.92 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "BSS138"
+			(at 121.92 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "hongjiacheng"
+			(at 121.92 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 121.92 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41180cd2-b880-4fba-9d93-6c1787a87809")
+		)
+		(pin "1"
+			(uuid "6fdb238f-d2da-41ec-8b81-638502db4ea1")
+		)
+		(pin "3"
+			(uuid "a95c567c-09ce-4a46-940e-c07f23d7b4ed")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "Q101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 190.5 52.07 90)
 		(unit 1)
@@ -12631,7 +15255,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e648f4fb-c416-42b2-ba5f-5772aa87dd19")
-		(property "Reference" "D103"
+		(property "Reference" "D105"
 			(at 194.31 52.3874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12772,7 +15396,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "D103")
+					(reference "D105")
 					(unit 1)
 				)
 			)
@@ -12780,7 +15404,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 91.44 100.33 0)
+		(at 68.58 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12790,8 +15414,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e73bb209-f9af-4d0e-b715-d433483f3617")
-		(property "Reference" "#PWR0105"
-			(at 91.44 104.14 0)
+		(property "Reference" "#PWR0107"
+			(at 68.58 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12802,7 +15426,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 91.44 95.25 0)
+			(at 68.58 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12812,7 +15436,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 100.33 0)
+			(at 68.58 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12823,7 +15447,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 100.33 0)
+			(at 68.58 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12834,7 +15458,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 91.44 100.33 0)
+			(at 68.58 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12849,7 +15473,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0105")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -13070,7 +15694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea68d1d6-38ec-47de-8e68-61d8cd13637d")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0135"
 			(at 243.84 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13129,7 +15753,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0129")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -13137,7 +15761,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 210.82 129.54 180)
+		(at 185.42 129.54 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13148,7 +15772,7 @@
 		(fields_autoplaced yes)
 		(uuid "eae92d7e-2ed8-40d5-8267-3bb7e97fb7a2")
 		(property "Reference" "TP103"
-			(at 213.36 131.5719 0)
+			(at 187.96 131.5719 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13159,7 +15783,7 @@
 			)
 		)
 		(property "Value" "LED2"
-			(at 213.36 134.1119 0)
+			(at 187.96 134.1119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13170,7 +15794,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 205.74 129.54 0)
+			(at 180.34 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13181,7 +15805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 129.54 0)
+			(at 180.34 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13192,7 +15816,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 210.82 129.54 0)
+			(at 185.42 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13203,7 +15827,7 @@
 			)
 		)
 		(property "assemble" "n"
-			(at 210.82 129.54 0)
+			(at 185.42 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13214,7 +15838,7 @@
 			)
 		)
 		(property "ManuPart#" "---"
-			(at 210.82 129.54 0)
+			(at 185.42 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13225,7 +15849,7 @@
 			)
 		)
 		(property "Manufacture" "---"
-			(at 210.82 129.54 0)
+			(at 185.42 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13236,12 +15860,160 @@
 			)
 		)
 		(pin "1"
-			(uuid "8b6cc1a6-1723-43e2-a774-8dd9f017a0d8")
+			(uuid "8b6cc1a6-1723-43e2-a774-8dd9f017a0da")
 		)
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "TP103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 114.3 120.65 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f1e4ac59-80db-432c-96a8-16d04d11ef48")
+		(property "Reference" "R104"
+			(at 111.76 119.3799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 111.76 121.9199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 116.078 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" "JLCPCB"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DistribPart#" "C25744"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC#" "C25744"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ManuPart#" "0402WGF1002TCE"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture" "UNI-ROYAL(Uniroyal Elec)"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "assemble" "y"
+			(at 114.3 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7a623da4-d5e9-4498-9887-094d1e25f0bb")
+		)
+		(pin "1"
+			(uuid "8d01944d-2a89-4766-abaa-ac7dfd094739")
+		)
+		(instances
+			(project "LEDcube"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -13259,7 +16031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f63f9169-6be7-474e-910e-7595dfe34053")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0126"
 			(at 208.28 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -13318,7 +16090,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0120")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -13326,7 +16098,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 128.27 0)
+		(at 68.58 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13336,8 +16108,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc6b496c-0790-40e0-8d20-4a7b55d7cd02")
-		(property "Reference" "#PWR0106"
-			(at 91.44 134.62 0)
+		(property "Reference" "#PWR0108"
+			(at 68.58 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13348,7 +16120,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 133.35 0)
+			(at 68.58 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13358,7 +16130,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 128.27 0)
+			(at 68.58 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13369,7 +16141,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 128.27 0)
+			(at 68.58 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13380,7 +16152,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 91.44 128.27 0)
+			(at 68.58 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13395,7 +16167,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0106")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -13413,7 +16185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fcc2b44d-1e24-41c8-8a4c-d4789be89dd2")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0102"
 			(at 53.34 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -13472,7 +16244,7 @@
 		(instances
 			(project "LEDcube"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR0101")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
